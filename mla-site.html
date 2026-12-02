@@ -3,31 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Saroop Chand Singla – MLA (Demo Website)</title>
+<meta name="theme-color" content="#ff7e54">
+<title>Saroop Chand Singla – Former MLA, Punjab (Demo Website)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600&family=Noto+Sans+Gurmukhi:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/src/css/site.css">
 </head>
 <body>
-<div class="note">Demo website – all text, numbers and images are placeholders to be replaced with real content</div>
-
 <nav><div class="c">
-  <b>Saroop Chand <i>Singla</i></b>
-  <ul>
-    <li><a href="#about">About</a></li><li><a href="#vision">Vision</a></li><li><a href="#campaigns">Campaigns</a></li>
-    <li><a href="#work">Work Done</a></li><li><a href="#events">Events</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#connect">Connect</a></li>
+  <a href="#top" class="logo"><img src="/assets/lotus.png" alt=""><div><b>Saroop Chand Singla</b><small>Former MLA · Bharatiya Janata Party</small></div></a>
+  <ul id="menu">
+    <li><a href="#about">About</a></li><li><a href="#vision">Vision</a></li>
+    <li><a href="#gallery">Gallery</a></li><li><a href="#connect">Connect</a></li>
   </ul>
-  <a href="#connect" class="btn" style="padding:9px 20px;font-size:14px">Join Us</a>
+  <a href="#connect" class="btn sm navcta">Join Us</a>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
 </div></nav>
 
 <!-- HERO -->
-<header class="hero"><div class="c">
+<header class="hero" id="top"><div class="c">
   <div class="t">
-    <span class="pill">Serving the People</span>
-    <h1>Together for a <span>stronger</span>, developed constituency</h1>
-    <p>Shri Saroop Chand Singla – MLA, Bharatiya Janata Party. Your voice, your issues, our commitment.</p>
-    <div class="btns"><a href="#campaigns" class="btn">Our Campaigns</a><a href="#connect" class="btn o">Share Your Issue</a></div>
+    <span class="chip"><img src="/assets/lotus.png" alt="">Bharatiya Janata Party</span>
+    <h1>Together for a <em>stronger,</em> developed constituency.</h1>
+    <p>Shri Saroop Chand Singla, Former MLA and President, Aggarwal Sabha Punjab. Your voice, your issues, our commitment, every day, in every ward and village.</p>
+    <div class="btns"><a href="#connect" class="btn ghost">Share Your Issue</a></div>
+    <div class="slogan"><span>सबका साथ</span><span>सबका विकास</span><span>सबका विश्वास</span></div>
   </div>
-  <div class="pic"><img src="/assets/mla.png" alt="Saroop Chand Singla" onerror="this.style.display='none'"></div>
+  <div class="pic">
+    <img class="mla" src="/assets/mla.png" alt="Saroop Chand Singla" onerror="this.style.display='none'">
+  </div>
 </div></header>
+
+<div class="marq" aria-hidden="true"><div class="track">
+  <span>Sabka Saath, Sabka Vikas, Sabka Vishwas</span><span>Serving the people, every day</span><span>Nation First</span><span>Development for all</span>
+  <span>Sabka Saath, Sabka Vikas, Sabka Vishwas</span><span>Serving the people, every day</span><span>Nation First</span><span>Development for all</span>
+</div></div>
 
 <!-- STATS -->
 <div class="stats"><div class="c">
@@ -39,105 +50,66 @@
 
 <!-- ABOUT -->
 <section id="about"><div class="c about">
-  <div class="ph"><img src="/assets/mla.png" alt="" onerror="this.remove();this.parentNode.textContent='Portrait photo'"></div>
-  <div>
-    <h2>About <span>Saroop Chand Singla</span></h2>
-    <p class="lead" style="max-width:none">Short biography goes here – background, journey in public life, role in BJP, and what drives the work. Two or three crisp paragraphs.</p>
-    <div class="grid g3">
-      <div class="box"><h3>Education</h3><p>—</p></div>
-      <div class="box"><h3>Public Life</h3><p>—</p></div>
-      <div class="box"><h3>Constituency</h3><p>—</p></div>
-    </div>
+  <div class="ph rv"><img src="/assets/mla.png" alt="" onerror="this.remove()"></div>
+  <div class="rv">
+    <span class="eyebrow">About</span>
+    <h2>Meet <em>Saroop Chand Singla</em></h2>
+    <p class="bio">Short biography goes here: background, journey in public life, role in BJP, and what drives the work. Two or three crisp paragraphs.</p>
+    <ul class="roles">
+      <li>Former MLA, Punjab Vidhan Sabha</li>
+      <li>Former CPS, Govt. of Punjab</li>
+      <li>President, Aggarwal Sabha Punjab</li>
+    </ul>
   </div>
 </div></section>
 
 <!-- VISION -->
-<section id="vision" class="alt"><div class="c">
-  <h2>Our <span>Vision</span></h2>
-  <p class="lead">Key focus areas for the constituency.</p>
-  <div class="grid g3">
-    <div class="box"><div class="i">🌾</div><h3>Farmers &amp; Agriculture</h3><p>Support for farmers, irrigation, MSP awareness and mandi facilities.</p></div>
-    <div class="box"><div class="i">🏥</div><h3>Health</h3><p>Better hospitals, health camps and Ayushman Bharat enrolment.</p></div>
-    <div class="box"><div class="i">🎓</div><h3>Education &amp; Skills</h3><p>Quality schools, skill centres and opportunities for youth.</p></div>
-    <div class="box"><div class="i">🛣️</div><h3>Roads &amp; Infrastructure</h3><p>Roads, drainage, water supply and street lighting.</p></div>
-    <div class="box"><div class="i">👩</div><h3>Women Empowerment</h3><p>Self-help groups, safety and schemes for women.</p></div>
-    <div class="box"><div class="i">💼</div><h3>Jobs &amp; Business</h3><p>Local industry, trade support and employment drives.</p></div>
-  </div>
-</div></section>
-
-<!-- CAMPAIGNS -->
-<section id="campaigns"><div class="c">
-  <h2>Ongoing <span>Campaigns</span></h2>
-  <p class="lead">Initiatives running on the ground – join any of them.</p>
-  <div class="grid g3">
-    <div class="box camp"><span class="badge o">Live</span><h3>Nasha Mukt Punjab</h3><p>Awareness drives in schools and villages against drug abuse.</p><div class="bar"><i style="width:65%"></i></div></div>
-    <div class="box camp g"><span class="badge">Live</span><h3>Swachh Gaon Abhiyan</h3><p>Cleanliness and plantation drive across wards.</p><div class="bar"><i style="width:48%"></i></div></div>
-    <div class="box camp"><span class="badge o">Live</span><h3>Har Ghar Tiranga</h3><p>Citizen participation campaign with local volunteers.</p><div class="bar"><i style="width:80%"></i></div></div>
-    <div class="box camp g"><span class="badge">Upcoming</span><h3>Free Health Camps</h3><p>Monthly medical checkup camps in every block.</p><div class="bar"><i style="width:20%"></i></div></div>
-    <div class="box camp"><span class="badge">Upcoming</span><h3>Yuva Rozgar Mela</h3><p>Job fair connecting local youth with employers.</p><div class="bar"><i style="width:10%"></i></div></div>
-    <div class="box camp g"><span class="badge o">Live</span><h3>Jan Samvad</h3><p>Open meetings where people raise issues directly.</p><div class="bar"><i style="width:55%"></i></div></div>
-  </div>
-</div></section>
-
-<!-- WORK DONE -->
-<section id="work" class="alt"><div class="c">
-  <h2>Work <span>Done</span></h2>
-  <p class="lead">A transparent record of progress.</p>
-  <div class="grid g2">
-    <div class="tl">
-      <div><b>2024</b><br>Project / milestone title – short description.</div>
-      <div><b>2023</b><br>Project / milestone title – short description.</div>
-      <div><b>2022</b><br>Project / milestone title – short description.</div>
-    </div>
-    <div class="box"><h3>Government Schemes – Check Eligibility</h3><p style="margin-bottom:14px">Find which central &amp; state schemes you qualify for.</p>
-      <form onsubmit="event.preventDefault();alert('Demo: eligibility checker')">
-        <input placeholder="Full name"><select><option>Select scheme</option><option>PM Kisan</option><option>Ayushman Bharat</option><option>Ujjwala</option><option>PM Awas</option></select>
-        <button class="btn">Check Now</button></form></div>
-  </div>
-</div></section>
-
-<!-- EVENTS -->
-<section id="events"><div class="c">
-  <h2>Upcoming <span>Events</span> &amp; News</h2>
-  <p class="lead">Rallies, meetings and latest updates.</p>
-  <div class="grid g3">
-    <div class="box"><span class="badge o">12 Dec</span><h3>Jan Samvad – Block A</h3><p>Open interaction with residents. 11 AM, Community Hall.</p></div>
-    <div class="box"><span class="badge o">18 Dec</span><h3>Health Camp</h3><p>Free checkup &amp; medicines. Civil Hospital Ground.</p></div>
-    <div class="box"><span class="badge o">25 Dec</span><h3>Youth Meet</h3><p>Skill and job opportunities for youth.</p></div>
+<section id="vision" class="vision"><div class="c">
+  <div class="head rv"><span class="eyebrow">Vision</span><h2>Six priorities for <em>our people</em></h2><p class="lead">Key focus areas for the constituency.</p></div>
+  <div class="vgrid rv">
+    <div class="v"><span class="n">01</span><h3>Farmers &amp; Agriculture</h3><p>Support for farmers, irrigation, MSP awareness and mandi facilities.</p></div>
+    <div class="v"><span class="n">02</span><h3>Health</h3><p>Better hospitals, health camps and Ayushman Bharat enrolment.</p></div>
+    <div class="v"><span class="n">03</span><h3>Education &amp; Skills</h3><p>Quality schools, skill centres and opportunities for youth.</p></div>
+    <div class="v"><span class="n">04</span><h3>Roads &amp; Infrastructure</h3><p>Roads, drainage, water supply and street lighting.</p></div>
+    <div class="v"><span class="n">05</span><h3>Women Empowerment</h3><p>Self-help groups, safety and schemes for women.</p></div>
+    <div class="v"><span class="n">06</span><h3>Jobs &amp; Business</h3><p>Local industry, trade support and employment drives.</p></div>
   </div>
 </div></section>
 
 <!-- GALLERY -->
-<section id="gallery" class="alt"><div class="c">
-  <h2>Photo <span>Gallery</span></h2><p class="lead">Moments from the field.</p>
-  <div class="gal">
-    <img src="/assets/gallery-7.png" alt="Public meeting" class="wide">
-    <img src="/assets/gallery-4.png" alt="Walking through the area" class="wide">
-    <img src="/assets/gallery-1.png" alt="Welcoming new members">
-    <img src="/assets/gallery-2.png" alt="Welcoming new members">
-    <img src="/assets/gallery-3.png" alt="Joining BJP">
-    <img src="/assets/gallery-5.png" alt="Addressing a gathering">
-    <img src="/assets/gallery-6.png" alt="Meeting with locals" class="wide">
+<section id="gallery" class="gallery"><div class="c">
+  <div class="head rv"><span class="eyebrow">Gallery</span><h2>Moments from the <em>field</em></h2></div>
+  <div class="gal rv">
+    <figure class="wide tall"><img src="/assets/gallery-7.png" alt="Public meeting" loading="lazy"><figcaption>Public meeting</figcaption></figure>
+    <figure><img src="/assets/gallery-1.png" alt="Welcoming new members" loading="lazy"><figcaption>Welcoming new members</figcaption></figure>
+    <figure><img src="/assets/gallery-2.png" alt="Welcoming new members" loading="lazy"><figcaption>Welcoming new members</figcaption></figure>
+    <figure><img src="/assets/gallery-3.png" alt="Joining BJP" loading="lazy"><figcaption>Joining BJP</figcaption></figure>
+    <figure><img src="/assets/gallery-5.png" alt="Addressing a gathering" loading="lazy"><figcaption>Addressing a gathering</figcaption></figure>
+    <figure class="wide"><img src="/assets/gallery-4.png" alt="Walking through the area" loading="lazy"><figcaption>Walking through the area</figcaption></figure>
+    <figure class="wide"><img src="/assets/gallery-6.png" alt="Meeting with locals" loading="lazy"><figcaption>Meeting with locals</figcaption></figure>
   </div>
 </div></section>
+<div class="lb" id="lb"><img alt=""></div>
 
 <!-- CONNECT -->
-<section id="connect" class="cta"><div class="c">
-  <h2>Connect with Us</h2><p class="lead">Raise an issue, volunteer, or suggest an idea.</p>
-  <div class="grid g2">
-    <div class="box"><h3 style="margin-bottom:12px">📝 Share your issue / Join as volunteer</h3>
-      <form onsubmit="event.preventDefault();alert('Thank you! (Demo – form not connected)');this.reset()">
-        <input placeholder="Your name" required><input placeholder="Mobile number" required>
+<section id="connect" class="connect"><div class="c">
+  <div class="head rv"><span class="eyebrow">Connect</span><h2>Raise an issue. <em>Be heard.</em></h2><p class="lead">Report a problem, volunteer, or suggest an idea.</p></div>
+  <div class="cgrid2">
+    <div class="card rv"><h3>Share your issue / Join as volunteer</h3>
+      <form onsubmit="event.preventDefault();alert('Thank you! (Demo: form not connected)');this.reset()">
+        <input placeholder="Your name" required><input placeholder="Mobile number" inputmode="tel" required>
         <select><option>I want to…</option><option>Report a problem</option><option>Join as volunteer</option><option>Give a suggestion</option></select>
         <textarea rows="3" placeholder="Message"></textarea><button class="btn">Submit</button></form></div>
-    <div class="box"><h3 style="margin-bottom:12px">Quick Contact</h3>
-      <p>📍 Office address – Constituency</p><p>📞 +91 00000 00000</p><p>✉️ office@example.com</p>
-      <p style="margin:14px 0 8px"><a class="btn" href="https://wa.me/910000000000" target="_blank" style="background:#25D366;border-color:#25D366">Chat on WhatsApp</a></p>
-      <p style="color:var(--m);font-size:14px">Follow: Facebook · Instagram · X · YouTube</p></div>
+    <div class="card rv"><h3>Quick contact</h3>
+      <div class="row"><span>⌖</span>Office address – Constituency</div>
+      <div class="row"><span>✆</span>+91 00000 00000</div>
+      <div class="row"><span>✉</span>office@example.com</div>
+      <p style="margin-top:20px"><a class="btn wa" href="https://wa.me/910000000000" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      <div class="soc"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">X</a><a href="#">YouTube</a></div></div>
   </div>
 </div></section>
 
-<footer><div class="c"><b>Saroop Chand Singla</b> · Demo website prepared as a sample · Content is placeholder</div></footer>
+<footer style="background:#000;color:#fff;padding:32px 0;font-size:20px"><div class="c"><div><b>Saroop Chand Singla</b><br>Former MLA · Bharatiya Janata Party</div><div style="font-size:24px;font-weight:600">Created by <span style="color:#FFB400">Fovea Infotech</span></div></div></footer>
 
 <script type="module" src="/src/js/site.js"></script>
 </body>
