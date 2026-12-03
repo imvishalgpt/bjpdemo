@@ -105,7 +105,7 @@ nav ul a:hover::after{width:100%}
 /* about */
 .about{display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:center}
 .about .ph{position:relative;aspect-ratio:4/5;border-radius:var(--r);background:linear-gradient(160deg,var(--saffron-l),#FFC48A);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
-.about .ph img{height:108%;width:auto;object-fit:contain;object-position:50% 0}
+.about .ph img{height:calc(100% - 24px);width:auto;object-fit:contain;object-position:bottom}
 .about .ph::after{content:"";position:absolute;inset:14px;border:1.5px solid rgba(255,255,255,.7);border-radius:12px;pointer-events:none}
 .about p.bio{font-size:18px;color:var(--muted);margin-bottom:28px}
 .roles{list-style:none;display:grid;gap:10px;margin-bottom:30px}
