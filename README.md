@@ -5,6 +5,7 @@ Multi-page Vite site: `index.html` (3-service hub) and `mla-site.html` (campaign
 ## Edit content
 - `src/config.js` – AI calling link, campaign PDF path, WhatsApp number
 - `public/assets/` – `mla.png` (cutout), `campaign-app.pdf`, gallery photos
+- `docs/campaign-app-features.html` – source of `campaign-app.pdf` (open in Chrome → Print → Save as PDF, background graphics on)
 
 ## Run locally
     npm install

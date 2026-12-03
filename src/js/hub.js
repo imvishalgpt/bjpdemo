@@ -6,7 +6,7 @@ document.getElementById("c-app").href = CONFIG.CAMPAIGN_APP_PDF;
 const pop = document.createElement("div");
 pop.id = "pdf-pop";
 pop.hidden = true;
-pop.innerHTML = '<div class="pdf-sheet"><button type="button" id="pdf-close" aria-label="Close">✕</button><iframe id="pdf-frame" title="Campaign App proposal"></iframe></div>';
+pop.innerHTML = '<div class="pdf-sheet"><button type="button" id="pdf-close" aria-label="Close">✕</button><iframe id="pdf-frame" title="Campaign App features"></iframe></div>';
 document.body.appendChild(pop);
 const frame = pop.querySelector("#pdf-frame");
 const closePop = () => { pop.hidden = true; frame.removeAttribute("src"); };
