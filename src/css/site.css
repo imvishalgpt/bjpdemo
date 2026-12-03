@@ -281,3 +281,25 @@ footer{background:#ff7e54;color:#fff;border-top:1px solid #ff8b7f}
 footer b{color:#fff}
 .about .ph{background:linear-gradient(160deg,#fde8de,#F2B591)}
 .quote{border-left-color:#ff7e54;font-style:normal;font-weight:500}
+
+/* phones and small tablets: hero grows with its content so the photo stays large */
+@media(max-width:960px){
+  .hero{height:auto;min-height:0;max-height:none}
+  .hero .c{height:auto;grid-template-rows:auto auto}
+  .hero .pic{height:auto;margin-top:20px}
+  .hero .pic img.mla{height:min(56svh,480px);max-height:none}
+}
+@media(max-width:600px){
+  .c{padding:0 18px}
+  section{padding:56px 0}
+  nav .c{gap:10px}
+  .logo{gap:8px;min-width:0}.logo img{width:32px;height:32px}
+  .logo b{font-size:16px}.logo small{font-size:9px;letter-spacing:.06em;display:block;line-height:1.35}
+  .burger{flex:none}
+  .stats{padding:40px 0}.stats .c>div{padding-left:16px;padding-right:8px}
+  .card{padding:22px 18px}
+  .head{margin-bottom:28px}
+  .v{padding:26px 22px}.v h3{margin-top:16px}
+}
+/* touch screens have no hover, so keep gallery captions visible */
+@media(hover:none){.gal figcaption{opacity:1}}
